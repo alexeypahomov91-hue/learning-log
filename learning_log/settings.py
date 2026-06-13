@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-at1yxckn_+m=g4$gidd_kpu2rm+m_(2e8yf_7p-vp5(v+mkb+%
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -118,6 +118,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 LOGIN_URL = '/users/login'
 
